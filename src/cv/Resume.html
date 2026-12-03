@@ -1,0 +1,484 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Kareem Ullah | Full Stack Developer CV</title>
+    <style>
+      @page {
+        size: A4;
+        margin: 0;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        width: 210mm;
+        height: 297mm;
+        margin: 0;
+      }
+
+      body {
+        color: #242424;
+        background: #fff;
+        font-family: Arial, Helvetica, sans-serif;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      .page {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        width: 210mm;
+        height: 297mm;
+        overflow: hidden;
+        background: #fff;
+      }
+
+      .header {
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        min-height: 64mm;
+        padding: 10mm 13mm 9mm 15mm;
+        color: #fff;
+        background: #171717;
+      }
+
+      .header::before {
+        position: absolute;
+        inset: 0 auto 0 0;
+        width: 2.5mm;
+        background: #e10600;
+        content: "";
+      }
+
+      .identity {
+        min-width: 0;
+        padding-right: 8mm;
+      }
+
+      .eyebrow {
+        margin: 0 0 3mm;
+        color: #ff625a;
+        font-size: 8pt;
+        font-weight: 700;
+        letter-spacing: 2.1px;
+        text-transform: uppercase;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: 28pt;
+        font-weight: 800;
+        letter-spacing: -0.8px;
+        line-height: 1;
+      }
+
+      .role {
+        margin: 2.5mm 0 5mm;
+        color: #d3d3d3;
+        font-size: 11pt;
+        letter-spacing: 0.5px;
+      }
+
+      .contact {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 2mm 5mm;
+        max-width: 130mm;
+        color: #f0f0f0;
+        font-size: 8pt;
+      }
+
+      .contact a,
+      .contact span {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      .portrait-wrap {
+        flex: 0 0 37mm;
+        width: 37mm;
+        height: 43mm;
+        padding: 1mm;
+        border: 0.6mm solid #e10600;
+        border-radius: 2mm;
+        background: #fff;
+      }
+
+      .portrait {
+        display: block;
+        width: 100%;
+        height: 100%;
+        border-radius: 1mm;
+        object-fit: cover;
+        object-position: center 27%;
+      }
+
+      .content {
+        display: grid;
+        flex: 1;
+        grid-template-columns: 61mm minmax(0, 1fr);
+        gap: 9mm;
+        padding: 9mm 13mm 11mm;
+      }
+
+      .sidebar {
+        padding: 6mm 5mm;
+        background: #f4f3f1;
+      }
+
+      .section {
+        margin: 0 0 6mm;
+      }
+
+      .section:last-child {
+        margin-bottom: 0;
+      }
+
+      h2 {
+        display: flex;
+        align-items: center;
+        gap: 2mm;
+        margin: 0 0 3mm;
+        color: #e10600;
+        font-size: 8pt;
+        font-weight: 800;
+        letter-spacing: 1.4px;
+        text-transform: uppercase;
+      }
+
+      h2::before {
+        width: 3mm;
+        height: 0.6mm;
+        background: #e10600;
+        content: "";
+      }
+
+      h3 {
+        margin: 0;
+        color: #202020;
+        font-size: 9pt;
+        font-weight: 700;
+        line-height: 1.25;
+      }
+
+      p {
+        margin: 0;
+        font-size: 8.4pt;
+        line-height: 1.45;
+      }
+
+      .skill-group {
+        margin-bottom: 3.4mm;
+      }
+
+      .skill-group:last-child {
+        margin-bottom: 0;
+      }
+
+      .skill-group h3 {
+        margin-bottom: 1mm;
+        font-size: 8.2pt;
+      }
+
+      .skill-group p,
+      .education-item p {
+        color: #5e5e5e;
+        font-size: 8pt;
+        line-height: 1.45;
+      }
+
+      .education-item {
+        margin-bottom: 3mm;
+      }
+
+      .education-item:last-child {
+        margin-bottom: 0;
+      }
+
+      .education-item h3 {
+        margin-bottom: 0.7mm;
+        font-size: 8.2pt;
+      }
+
+      .main {
+        min-width: 0;
+        padding-top: 1mm;
+      }
+
+      .summary {
+        margin-bottom: 6mm;
+      }
+
+      .summary p {
+        color: #555;
+        font-size: 9.4pt;
+        line-height: 1.55;
+      }
+
+      .experience-heading {
+        margin-bottom: 3mm;
+      }
+
+      .job {
+        position: relative;
+        margin-bottom: 4.5mm;
+        padding-left: 4mm;
+        border-left: 0.5mm solid #e3e1de;
+      }
+
+      .job:last-child {
+        margin-bottom: 0;
+      }
+
+      .job::before {
+        position: absolute;
+        top: 1mm;
+        left: -1.05mm;
+        width: 1.6mm;
+        height: 1.6mm;
+        border-radius: 50%;
+        background: #e10600;
+        content: "";
+      }
+
+      .job-top {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 3mm;
+      }
+
+      .job-top h3 {
+        font-size: 9pt;
+      }
+
+      .period {
+        flex: none;
+        color: #e10600;
+        font-size: 7.5pt;
+        font-weight: 700;
+      }
+
+      .company {
+        margin: 0.8mm 0 1.2mm;
+        color: #777;
+        font-size: 8pt;
+      }
+
+      ul {
+        margin: 0;
+        padding-left: 3.5mm;
+        color: #4b4b4b;
+      }
+
+      li {
+        margin: 0 0 1mm;
+        padding-left: 0.5mm;
+        font-size: 8pt;
+        line-height: 1.4;
+      }
+
+      li:last-child {
+        margin-bottom: 0;
+      }
+
+      .project-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 4mm 5mm;
+      }
+
+      .project-card {
+        padding-top: 2mm;
+        border-top: 0.5mm solid #e3e1de;
+      }
+
+      .project-card h3 {
+        margin-bottom: 1mm;
+        font-size: 8.5pt;
+      }
+
+      .project-card p {
+        color: #595959;
+        font-size: 7.8pt;
+        line-height: 1.4;
+      }
+
+      .project-card .project-stack {
+        margin-top: 1mm;
+        color: #9a332f;
+        font-size: 7pt;
+        font-weight: 700;
+      }
+
+      .footer {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin: auto 13mm 0;
+        padding: 3mm 0 4mm;
+        border-top: 0.3mm solid #e5e2df;
+        color: #777;
+        font-size: 7pt;
+      }
+
+      .footer strong {
+        color: #e10600;
+        font-weight: 700;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <header class="header">
+        <div class="identity">
+          <p class="eyebrow">Curriculum Vitae</p>
+          <h1>Kareem Ullah</h1>
+          <p class="role">Full Stack Developer</p>
+          <div class="contact">
+            <a href="mailto:kareemusmani80@gmail.com">kareemusmani80@gmail.com</a>
+            <a href="tel:03338185347">03338185347</a>
+            <span>Karachi, Pakistan</span>
+            <a href="https://pk.linkedin.com/in/kareem-usmani-8b0b94381">LinkedIn</a>
+            <a href="https://github.com/KareemUsmani">GitHub</a>
+          </div>
+        </div>
+        <div class="portrait-wrap">
+          <img
+            class="portrait"
+            src="../../public/images/about-portrait.jpg"
+            alt="Portrait of Kareem Ullah"
+          />
+        </div>
+      </header>
+
+      <div class="content">
+        <aside class="sidebar">
+          <section class="section">
+            <h2>Core skills</h2>
+            <div class="skill-group">
+              <h3>Frontend</h3>
+              <p>React, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind</p>
+            </div>
+            <div class="skill-group">
+              <h3>Backend</h3>
+              <p>Node.js, Express, MongoDB, PostgreSQL, REST, GraphQL</p>
+            </div>
+            <div class="skill-group">
+              <h3>3D &amp; tools</h3>
+              <p>Three.js, WebGL, Framer Motion, Docker, AWS, Git</p>
+            </div>
+          </section>
+
+          <section class="section">
+            <h2>Education</h2>
+            <div class="education-item">
+              <h3>BS Computer Science</h3>
+              <p>University of the Punjab · 2018–2022</p>
+            </div>
+            <div class="education-item">
+              <h3>Meta Full-Stack Developer</h3>
+              <p>Coursera · 2023</p>
+            </div>
+            <div class="education-item">
+              <h3>Three.js Journey</h3>
+              <p>Bruno Simon · 2024</p>
+            </div>
+          </section>
+        </aside>
+
+        <div class="main">
+          <section class="section summary">
+            <h2>Profile</h2>
+            <p>
+              Full Stack Developer focused on building modern, fast and scalable web applications.
+              Experienced across React interfaces, Node.js services and immersive Three.js
+              experiences.
+            </p>
+          </section>
+
+          <section class="section">
+            <h2 class="experience-heading">Experience</h2>
+
+            <article class="job">
+              <div class="job-top">
+                <h3>Senior Full Stack Developer</h3>
+                <span class="period">2024–Present</span>
+              </div>
+              <p class="company">Nexa Digital · Full-time</p>
+              <ul>
+                <li>Lead frontend architecture for a multi-tenant SaaS product and mentor developers.</li>
+                <li>Rebuilt a React and TypeScript dashboard, reducing load time by 46%.</li>
+                <li>Designed Node.js services handling 2M+ requests per month.</li>
+              </ul>
+            </article>
+
+            <article class="job">
+              <div class="job-top">
+                <h3>Full Stack Developer</h3>
+                <span class="period">2022–2024</span>
+              </div>
+              <p class="company">PixelForge Studio · Full-time</p>
+              <ul>
+                <li>Shipped client products across e-commerce, fintech and creative industries.</li>
+                <li>Built a WebGL product experience with Three.js and introduced CI pipelines.</li>
+              </ul>
+            </article>
+
+            <article class="job">
+              <div class="job-top">
+                <h3>Frontend Developer</h3>
+                <span class="period">2021–2022</span>
+              </div>
+              <p class="company">CodeCrafters · Full-time</p>
+              <ul>
+                <li>Built accessible, high-fidelity interfaces for startups and agencies.</li>
+                <li>Improved Lighthouse performance scores from 62 to 96.</li>
+              </ul>
+            </article>
+
+            <article class="job">
+              <div class="job-top">
+                <h3>Freelance Web Developer</h3>
+                <span class="period">2020–2021</span>
+              </div>
+              <p class="company">Self-employed · Freelance</p>
+              <ul>
+                <li>Built websites for small businesses from design through deployment.</li>
+                <li>Handled hosting, domains and ongoing maintenance for clients.</li>
+              </ul>
+            </article>
+          </section>
+
+          <section class="section">
+            <h2>Selected projects</h2>
+            <div class="project-grid">
+              <article class="project-card">
+                <h3>Nova Analytics</h3>
+                <p>Realtime analytics dashboard with charts and team workspaces.</p>
+                <p class="project-stack">React · Node.js · MongoDB</p>
+              </article>
+              <article class="project-card">
+                <h3>Orbit 3D</h3>
+                <p>Interactive WebGL product configurator built for the browser.</p>
+                <p class="project-stack">Three.js · React · GSAP</p>
+              </article>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <footer class="footer">
+        <span><strong>KAREEM ULLAH</strong> · FULL STACK DEVELOPER</span>
+        <span>Karachi, Pakistan</span>
+      </footer>
+    </main>
+  </body>
+</html>

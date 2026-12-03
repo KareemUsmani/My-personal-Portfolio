@@ -1,0 +1,12 @@
+@import './styles/base.css';
+@import './components/Button/Button.css';
+@import './components/Loader/Loader.css';
+@import './components/Header/Header.css';
+@import './sections/Hero/Hero.css';
+@import './sections/About/About.css';
+@import './sections/Skills/Skills.css';
+@import './sections/Projects/Projects.css';
+@import './sections/Experience/Experience.css';
+@import './sections/Contact/Contact.css';
+@import './components/Footer/Footer.css';
+@import './styles/responsive.css';
