@@ -1,6 +1,5 @@
-import { aboutCards, stats } from '../../data/profile'
+import { aboutCards } from '../../data/profile'
 import { ArrowUpRight, Bolt, Code, Diamond } from '../../components/shared/Icons'
-import Counter from '../../components/shared/Counter'
 import Reveal from '../../components/shared/Reveal'
 import SectionHeader from '../../components/shared/SectionHeader'
 
@@ -42,7 +41,7 @@ export default function About() {
               </div>
             </div>
             <div className="about__experience-badge">
-              <strong>3+</strong>
+              <strong>2+</strong>
               <span>
                 Years of
                 <br />
@@ -53,7 +52,7 @@ export default function About() {
 
           <div className="about__content">
             <SectionHeader
-              eyebrow="About me"
+              eyebrow="About Me"
               title={
                 <>
                   Passionate Developer
@@ -67,7 +66,7 @@ export default function About() {
               <p className="about__text">
                 I&apos;m <strong>Kareem Ullah</strong>, an <strong className="text-red">AI Powered</strong> Full Stack
                 Developer from Pakistan. I specialize in the MERN stack and enjoy turning ideas into real-world web
-                applications — from pixel perfect interfaces to the APIs that power them.
+                applications from pixel perfect interfaces to the APIs that power them.
               </p>
             </Reveal>
 
@@ -105,16 +104,6 @@ export default function About() {
           </div>
         </div>
 
-        <div className="about__stats">
-          {stats.map((stat, index) => (
-            <Reveal key={stat.label} variant="up" delay={index * 90} className="about__stat">
-              <span className="about__stat-value">
-                <Counter value={stat.value} suffix={stat.suffix} />
-              </span>
-              <span className="about__stat-label">{stat.label}</span>
-            </Reveal>
-          ))}
-        </div>
       </div>
     </section>
   )

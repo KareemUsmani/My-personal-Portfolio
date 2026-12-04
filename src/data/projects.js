@@ -1,6 +1,5 @@
 ﻿export const projects = [
   {
-    number: '01',
     title: 'Nova Analytics',
     category: 'Full Stack',
     tagline: 'SaaS analytics dashboard',
@@ -12,7 +11,6 @@
     link: '#projects',
   },
   {
-    number: '02',
     title: 'Aurum Store',
     category: 'Full Stack',
     tagline: 'Headless e-commerce platform',
@@ -24,7 +22,6 @@
     link: '#projects',
   },
   {
-    number: '03',
     title: 'Orbit 3D',
     category: '3D / WebGL',
     tagline: 'Interactive product configurator',
@@ -36,7 +33,6 @@
     link: '#projects',
   },
   {
-    number: '04',
     title: 'Pulse Chat',
     category: 'Full Stack',
     tagline: 'Realtime messaging app',

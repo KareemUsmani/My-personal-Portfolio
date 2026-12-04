@@ -32,9 +32,6 @@ export default function Skills() {
               A full stack toolkit built over years of shipping real products. I care about clean architecture,
               thoughtful motion and interfaces that feel effortless on every screen.
             </p>
-            <span className="skills__intro-meta">
-              <i /> Always learning something new
-            </span>
           </Reveal>
         </div>
 

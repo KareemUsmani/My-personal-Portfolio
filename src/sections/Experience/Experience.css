@@ -180,6 +180,16 @@
   color: var(--red);
 }
 
+.timeline__platforms {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px dashed #e7e1da;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.09em;
+  color: #9a948d;
+}
+
 .experience__side {
   position: sticky;
   top: 100px;

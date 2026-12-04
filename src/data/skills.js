@@ -5,10 +5,10 @@
     title: 'Frontend',
     description: 'Interfaces that feel as good as they look.',
     items: [
-      { name: 'React / Next.js', level: 95 },
-      { name: 'JavaScript / TypeScript', level: 92 },
+      { name: 'React', level: 95 },
+      { name: 'JavaScript (ES6+)', level: 92 },
       { name: 'HTML / CSS / Tailwind', level: 96 },
-      { name: 'Three.js / WebGL', level: 85 },
+      { name: 'Responsive Web Design', level: 90 },
     ],
   },
   {
@@ -19,8 +19,9 @@
     items: [
       { name: 'Node.js / Express', level: 90 },
       { name: 'MongoDB / Mongoose', level: 88 },
-      { name: 'PostgreSQL / Prisma', level: 82 },
-      { name: 'REST / GraphQL', level: 86 },
+      { name: 'REST APIs', level: 86 },
+      { name: 'Authentication & Authorization', level: 82 },
+      { name: 'JWT', level: 85 },
     ],
   },
   {
@@ -30,9 +31,12 @@
     description: 'A workflow tuned for shipping fast.',
     items: [
       { name: 'Git / GitHub', level: 92 },
-      { name: 'Docker', level: 78 },
-      { name: 'AWS / Vercel', level: 80 },
-      { name: 'Figma / Framer', level: 85 },
+      { name: 'Vibe Coding', level: 88 },
+      { name: 'Netlify', level: 85 },
+      { name: 'Postman', level: 90 },
+      { name: 'Prompt Engineering', level: 86 },
+      { name: 'Vercel', level: 80 },
+      { name: 'Figma', level: 85 },
     ],
   },
 ]

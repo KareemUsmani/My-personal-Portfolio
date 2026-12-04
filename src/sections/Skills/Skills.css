@@ -5,6 +5,10 @@
   background: var(--paper);
 }
 
+.skills .eyebrow__dot {
+  display: none;
+}
+
 .skills__watermark {
   position: absolute;
   top: 4%;

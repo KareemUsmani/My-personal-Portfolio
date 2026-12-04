@@ -42,7 +42,7 @@ export default function Experience() {
                   <p className="timeline__company">
                     {item.company}
                     <span> / </span>
-                    <em>Remote</em>
+                    <em>{item.location}</em>
                   </p>
                   <p className="timeline__desc">{item.description}</p>
                   <ul className="timeline__list">
@@ -53,6 +53,7 @@ export default function Experience() {
                       </li>
                     ))}
                   </ul>
+                  {item.platforms && <p className="timeline__platforms">{item.platforms}</p>}
                 </div>
               </Reveal>
             ))}
@@ -78,11 +79,14 @@ export default function Experience() {
             <Reveal variant="right" delay={240} className="experience__cta">
               <span className="experience__cta-star">✳</span>
               <h3>
-                Curious about
+                Curious About
                 <br />
-                the full story?
+                the Full Story?
               </h3>
-              <p>Grab a copy of my CV, or let&apos;s talk about what we could build together.</p>
+              <p>
+                Want to know more about my skills, experience, and projects? Download my CV to
+                explore my journey, or let&apos;s connect and discuss what we can build together.
+              </p>
               <Button as="a" variant="light" href="/kareem-ullah-cv.pdf" download>
                 <Download size={18} />
                 Download CV

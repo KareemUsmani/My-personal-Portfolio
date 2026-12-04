@@ -51,19 +51,22 @@ export const aboutCards = [
 
 export const techStack = [
   'React',
-  'Next.js',
-  'TypeScript',
+  'JavaScript (ES6+)',
+  'HTML / CSS / Tailwind',
+  'Responsive Web Design',
   'Node.js',
   'Express',
-  'MongoDB',
-  'PostgreSQL',
-  'Three.js',
-  'Tailwind',
-  'Framer Motion',
-  'Socket.io',
-  'Docker',
-  'AWS',
-  'Git',
+  'MongoDB / Mongoose',
+  'REST APIs',
+  'Authentication & Authorization',
+  'JWT',
+  'Git / GitHub',
+  'Vibe Coding',
+  'Netlify',
+  'Postman',
+  'Prompt Engineering',
+  'Vercel',
+  'Figma',
 ]
 
 export const services = [

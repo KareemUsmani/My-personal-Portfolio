@@ -61,7 +61,6 @@ export default function Projects() {
             >
               <div className="project__visual">
                 <ProjectVisual variant={project.visual} />
-                <span className="project__index">{project.number}</span>
                 <span className="project__open">
                   <ArrowUpRight size={20} />
                 </span>
