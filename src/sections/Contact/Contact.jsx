@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { profile, socials } from '../../data/profile'
 import Button from '../../components/Button/Button'
 import { ArrowRight, Mail, MapPin, Phone, Send, socialIcons } from '../../components/shared/Icons'
+import ParticleBackdrop from '../../components/shared/ParticleBackdrop'
 import Reveal from '../../components/shared/Reveal'
 import SectionHeader from '../../components/shared/SectionHeader'
 
@@ -51,13 +52,14 @@ export default function Contact() {
   return (
     <section id="contact" className="section contact">
       <div className="contact__grid-bg" aria-hidden="true" />
-      <div className="contact__glow" aria-hidden="true" />
+      <ParticleBackdrop variant="dark" density={0.9} />
 
       <div className="container">
         <div className="contact__head">
           <SectionHeader
             light
             eyebrow="Contact"
+            dot={false}
             title={
               <>
                 Have a project in mind?
@@ -68,7 +70,6 @@ export default function Contact() {
             description="Tell me a little about what you're working on. Whether it's a new product, a redesign or a tricky feature — I'd love to hear it."
           />
           <Reveal variant="up" delay={180} className="contact__availability">
-            <span className="contact__availability-dot" />
             {profile.availability}
           </Reveal>
         </div>
@@ -144,7 +145,7 @@ export default function Contact() {
                     name="name"
                     value={form.name}
                     onChange={handleChange}
-                    placeholder="John Carter"
+                    placeholder="Enter your name"
                     required
                     maxLength={80}
                   />

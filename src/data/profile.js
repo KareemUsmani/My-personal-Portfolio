@@ -25,7 +25,7 @@ export const socials = [
 ]
 
 export const stats = [
-  { value: 3, suffix: '+', label: 'Years of Experience' },
+  { value: 2, suffix: '+', label: 'Years of Experience' },
   { value: 40, suffix: '+', label: 'Projects Delivered' },
   { value: 25, suffix: '+', label: 'Happy Clients' },
   { value: 15, suffix: '+', label: 'Open Source Repos' },

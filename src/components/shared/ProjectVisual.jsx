@@ -12,7 +12,16 @@ function Chrome({ label = 'preview' }) {
   )
 }
 
-export default function ProjectVisual({ variant }) {
+export default function ProjectVisual({ variant, image, preview }) {
+  if (image) {
+    return (
+      <div className="mock mock--shot">
+        <Chrome label={preview || 'live preview'} />
+        <img className="mock__shot" src={image} alt="" loading="lazy" />
+      </div>
+    )
+  }
+
   if (variant === 'dashboard') {
     return (
       <div className="mock mock--dash">

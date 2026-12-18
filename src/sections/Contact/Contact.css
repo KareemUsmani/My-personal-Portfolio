@@ -3,9 +3,14 @@
    ========================================================================== */
 .contact {
   position: relative;
-  background: var(--ink);
+  background: #000;
   color: #fff;
   overflow: hidden;
+}
+
+.contact .container {
+  position: relative;
+  z-index: 1;
 }
 
 .contact__grid-bg {
@@ -18,18 +23,6 @@
   background-size: 72px 72px;
   mask-image: radial-gradient(ellipse at 72% 16%, #000, transparent 68%);
   -webkit-mask-image: radial-gradient(ellipse at 72% 16%, #000, transparent 68%);
-}
-
-.contact__glow {
-  position: absolute;
-  top: -320px;
-  right: -180px;
-  width: 760px;
-  height: 760px;
-  border-radius: 50%;
-  background: radial-gradient(circle, rgba(225, 6, 0, 0.32), transparent 64%);
-  filter: blur(24px);
-  pointer-events: none;
 }
 
 .contact__head {
@@ -58,14 +51,6 @@
   font-size: 0.72rem;
   color: #c9c9c9;
   white-space: nowrap;
-}
-
-.contact__availability-dot {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: var(--green);
-  animation: pulse 2.2s ease-in-out infinite;
 }
 
 .contact__grid {
@@ -114,8 +99,8 @@
   width: 42px;
   height: 42px;
   border-radius: 12px;
-  background: rgba(225, 6, 0, 0.14);
-  color: #ff5750;
+  background: var(--red);
+  color: #fff;
 }
 
 .contact__card-row > span:nth-child(2) {

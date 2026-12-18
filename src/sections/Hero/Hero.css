@@ -12,9 +12,57 @@
   overflow: hidden;
 }
 
-.hero__stripes {
+.hero__aura {
   position: absolute;
   inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.hero__aura::before,
+.hero__aura::after {
+  content: '';
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(72px);
+  will-change: transform;
+}
+
+.hero__aura::before {
+  top: 6%;
+  left: -12%;
+  width: 46vw;
+  max-width: 560px;
+  aspect-ratio: 1;
+  background: radial-gradient(circle, rgba(225, 6, 0, 0.13), rgba(225, 6, 0, 0) 68%);
+  animation: heroAuraA 18s ease-in-out infinite alternate;
+}
+
+.hero__aura::after {
+  right: -8%;
+  bottom: -8%;
+  width: 40vw;
+  max-width: 480px;
+  aspect-ratio: 1;
+  background: radial-gradient(circle, rgba(11, 11, 11, 0.08), rgba(11, 11, 11, 0) 70%);
+  animation: heroAuraB 22s ease-in-out infinite alternate;
+}
+
+.hero__canvas {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  mask-image: linear-gradient(180deg, #000 0%, rgba(0, 0, 0, 0.78) 62%, transparent 100%);
+  -webkit-mask-image: linear-gradient(180deg, #000 0%, rgba(0, 0, 0, 0.78) 62%, transparent 100%);
+}
+
+.hero__stripes {
+  position: absolute;
+  inset: -18px;
   z-index: 0;
   pointer-events: none;
   background: repeating-linear-gradient(
@@ -24,6 +72,34 @@
   );
   mask-image: linear-gradient(180deg, #000 0%, rgba(0, 0, 0, 0.25) 60%, transparent 100%);
   -webkit-mask-image: linear-gradient(180deg, #000 0%, rgba(0, 0, 0, 0.25) 60%, transparent 100%);
+  animation: heroStripesDrift 16s ease-in-out infinite alternate;
+}
+
+@keyframes heroAuraA {
+  from {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  to {
+    transform: translate3d(9%, 12%, 0) scale(1.12);
+  }
+}
+
+@keyframes heroAuraB {
+  from {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  to {
+    transform: translate3d(-8%, -10%, 0) scale(1.1);
+  }
+}
+
+@keyframes heroStripesDrift {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-14px, 10px, 0);
+  }
 }
 
 .hero__grid {
@@ -258,6 +334,17 @@
   aspect-ratio: 1;
   border: 1px solid rgba(0, 0, 0, 0.16);
   border-radius: 50%;
+  animation: heroCircleFloat 9s ease-in-out infinite;
+}
+
+@keyframes heroCircleFloat {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -14px, 0);
+  }
 }
 
 .hero__side-note {
@@ -361,5 +448,14 @@
   }
   100% {
     transform: translateX(100%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero__aura::before,
+  .hero__aura::after,
+  .hero__stripes,
+  .hero__circle {
+    animation: none;
   }
 }

@@ -2,6 +2,11 @@
   background: var(--paper);
 }
 
+.experience .container {
+  position: relative;
+  z-index: 1;
+}
+
 .experience__head {
   display: flex;
   align-items: flex-end;

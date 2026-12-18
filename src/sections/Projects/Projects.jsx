@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { projectFilters, projects } from '../../data/projects'
 import Button from '../../components/Button/Button'
 import { ArrowRight, ArrowUpRight, Github } from '../../components/shared/Icons'
+import ParticleBackdrop from '../../components/shared/ParticleBackdrop'
 import ProjectVisual from '../../components/shared/ProjectVisual'
 import Reveal from '../../components/shared/Reveal'
 import SectionHeader from '../../components/shared/SectionHeader'
@@ -14,6 +15,7 @@ export default function Projects() {
 
   return (
     <section id="projects" className="section projects">
+      <ParticleBackdrop variant="light" density={1} />
       <div className="projects__bg-text" aria-hidden="true">
         WORK
       </div>
@@ -60,7 +62,11 @@ export default function Projects() {
               className="project"
             >
               <div className="project__visual">
-                <ProjectVisual variant={project.visual} />
+                <ProjectVisual
+                  variant={project.visual}
+                  image={project.image}
+                  preview={project.preview}
+                />
                 <span className="project__open">
                   <ArrowUpRight size={20} />
                 </span>
@@ -85,8 +91,14 @@ export default function Projects() {
                   ))}
                 </ul>
 
-                <a className="project__link" href={project.link} aria-label={`View ${project.title} case study`}>
-                  <span>View case study</span>
+                <a
+                  className="project__link"
+                  href={project.link}
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label={`Visit ${project.title} live site`}
+                >
+                  <span>Visit live project</span>
                   <ArrowRight size={18} />
                 </a>
               </div>

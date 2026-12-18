@@ -2,6 +2,7 @@ import 'dotenv/config'
 import express from 'express'
 import cors from 'cors'
 import nodemailer from 'nodemailer'
+import { buildContactEmailHtml } from './emailTemplate.js'
 import fs from 'node:fs/promises'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -133,6 +134,7 @@ app.post('/api/contact', rateLimit, async (req, res) => {
           'Message:',
           entry.message,
         ].join('\n'),
+        html: buildContactEmailHtml(entry),
       })
     } catch (error) {
       console.error('[contact] email delivery failed', error)

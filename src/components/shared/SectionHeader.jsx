@@ -6,6 +6,7 @@ export default function SectionHeader({
   description,
   align = 'start',
   light = false,
+  dot = true,
   className = '',
 }) {
   return (
@@ -14,7 +15,7 @@ export default function SectionHeader({
     >
       <Reveal variant="up">
         <p className="eyebrow">
-          <span className="eyebrow__dot" />
+          {dot && <span className="eyebrow__dot" />}
           {eyebrow}
           <span className="eyebrow__line" />
         </p>

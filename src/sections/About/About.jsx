@@ -1,5 +1,6 @@
 import { aboutCards } from '../../data/profile'
 import { ArrowUpRight, Bolt, Code, Diamond } from '../../components/shared/Icons'
+import ParticleBackdrop from '../../components/shared/ParticleBackdrop'
 import Reveal from '../../components/shared/Reveal'
 import SectionHeader from '../../components/shared/SectionHeader'
 
@@ -12,6 +13,7 @@ const iconMap = {
 export default function About() {
   return (
     <section id="about" className="section about">
+      <ParticleBackdrop variant="light" density={1} />
       <div className="about__stripes" aria-hidden="true" />
       <div className="about__bg-text" aria-hidden="true">
         ABOUT

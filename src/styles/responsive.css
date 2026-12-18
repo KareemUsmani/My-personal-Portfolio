@@ -73,18 +73,13 @@
     max-width: 620px;
   }
 
-  .skills__grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+  .skills__tabs {
+    gap: 10px;
   }
 
-  .skills__card:last-child {
-    grid-column: span 2;
-  }
-
-  .skills__card:last-child .skills__list {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    column-gap: 32px;
+  .skills-tab {
+    padding: 14px 15px;
+    gap: 11px;
   }
 
   .experience__grid {
@@ -131,6 +126,7 @@
   .footer__nav {
     grid-column: 1 / -1;
     order: 4;
+    justify-content: flex-start;
     padding-top: 8px;
   }
 
@@ -228,16 +224,26 @@
     justify-content: space-between;
   }
 
-  .skills__grid {
+  .skills__panel {
     grid-template-columns: 1fr;
+    gap: 28px;
+    min-height: 0;
   }
 
-  .skills__card:last-child {
-    grid-column: auto;
+  .skills__panel-top {
+    margin-bottom: 20px;
   }
 
-  .skills__card:last-child .skills__list {
-    display: flex;
+  .skills__panel-meta {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px 28px;
+    margin-top: 20px;
+    padding-top: 16px;
+  }
+
+  .skills__panel-meta span {
+    gap: 8px;
   }
 
   .skills__list {
@@ -274,12 +280,6 @@
 
   .about__grid {
     gap: 64px;
-  }
-
-  .skills__stack {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 16px;
   }
 
   .about__bg-text,
@@ -508,23 +508,64 @@
     padding-left: 18px;
   }
 
-  .skills__stack {
+  .skills__tabs {
+    grid-template-columns: 1fr;
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+
+  .skills-tab {
+    padding: 12px 14px;
+    border-radius: 14px;
+  }
+
+  .skills-tab__icon {
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+  }
+
+  .skills__panel {
+    gap: 24px;
+    padding: 22px 18px;
+    border-radius: 20px;
+  }
+
+  .skills__panel-top {
+    margin-bottom: 18px;
+  }
+
+  .skills__icon {
+    width: 46px;
+    height: 46px;
+    border-radius: 14px;
+  }
+
+  .skills__meter {
+    width: 68px;
+    height: 68px;
+  }
+
+  .skills__title {
+    font-size: 1.5rem;
+  }
+
+  .skills__panel-meta {
     flex-direction: column;
-    align-items: flex-start;
-    gap: 16px;
+    gap: 8px;
   }
 
-  .skills__chips {
-    gap: 6px;
+  .skills__ghost {
+    top: -12px;
+    font-size: 5.6rem;
   }
 
-  .tech-chip {
-    padding: 7px 12px;
-    font-size: 0.72rem;
+  .skill__row {
+    gap: 8px;
   }
 
-  .skills__card {
-    padding: 24px 20px;
+  .skill__name {
+    font-size: 0.82rem;
   }
 
   .project__visual {
@@ -597,10 +638,6 @@
 
   .footer__socials {
     justify-self: start;
-  }
-
-  .footer__tagline {
-    max-width: 100%;
   }
 
   .footer__nav {

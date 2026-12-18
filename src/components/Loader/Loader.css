@@ -51,12 +51,31 @@
   gap: 20px;
 }
 
-.loader__logo {
-  width: clamp(220px, 36vw, 360px);
-  height: auto;
-  padding: 6px;
-  border-radius: 4px;
-  background: #fff;
+.loader__wordmark {
+  position: relative;
+  display: inline-block;
+  font-family: var(--font-logo);
+  font-size: clamp(3.5rem, 16vw, 12.5rem);
+  font-weight: 900;
+  line-height: 0.8;
+  letter-spacing: -0.06em;
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.15);
+  white-space: nowrap;
+  user-select: none;
+}
+
+.loader__wordmark::after {
+  content: attr(data-text);
+  position: absolute;
+  inset: 0;
+  color: transparent;
+  -webkit-text-stroke: 0;
+  background: linear-gradient(90deg, var(--red), var(--red)) left center / calc(var(--load, 0) * 1%) 100% no-repeat;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  pointer-events: none;
 }
 
 .loader__mark {

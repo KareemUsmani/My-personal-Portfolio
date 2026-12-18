@@ -1,16 +1,19 @@
-import { education, experience } from '../../data/experience'
+import { experience, education } from '../../data/experience'
 import Button from '../../components/Button/Button'
 import { ArrowRight, Check, Download } from '../../components/shared/Icons'
+import ParticleBackdrop from '../../components/shared/ParticleBackdrop'
 import Reveal from '../../components/shared/Reveal'
 import SectionHeader from '../../components/shared/SectionHeader'
 
 export default function Experience() {
   return (
     <section id="experience" className="section experience">
+      <ParticleBackdrop variant="light" density={0.9} />
       <div className="container">
         <div className="experience__head">
           <SectionHeader
             eyebrow="My journey"
+            dot={false}
             title={
               <>
                 Experience &amp; <span className="text-red">Education</span>
@@ -19,7 +22,7 @@ export default function Experience() {
             description="Years of building products with teams and clients — and the learning that keeps it moving forward."
           />
           <Reveal variant="up" delay={150} className="experience__years">
-            <span className="experience__years-value">3+</span>
+            <span className="experience__years-value">2+</span>
             <span className="experience__years-label">
               Years crafting
               <br />

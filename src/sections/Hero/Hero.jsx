@@ -1,10 +1,13 @@
 import { profile, socials } from '../../data/profile'
 import Button from '../../components/Button/Button'
 import { socialIcons, ArrowRight, Asterisk, Download } from '../../components/shared/Icons'
+import HeroBackground from './HeroBackground'
 
 export default function Hero({ ready }) {
   return (
     <section id="home" className={`hero${ready ? ' hero--ready' : ''}`}>
+      <div className="hero__aura" aria-hidden="true" />
+      <HeroBackground />
       <div className="hero__stripes" aria-hidden="true" />
 
       <div className="hero__grid">

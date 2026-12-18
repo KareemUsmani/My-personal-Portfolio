@@ -42,7 +42,14 @@ export default function Loader({ onComplete }) {
       </div>
 
       <div className="loader__center">
-        <img className="loader__logo" src="/images/brand-logo.png" alt="Kareem Ullah Developer" />
+        <span
+          className="loader__wordmark"
+          data-text="KAREEM"
+          style={{ '--load': progress }}
+          aria-hidden="true"
+        >
+          KAREEM
+        </span>
       </div>
 
       <div className="loader__bottom">

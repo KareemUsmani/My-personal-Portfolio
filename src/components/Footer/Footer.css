@@ -12,7 +12,7 @@
 
 .footer__top {
   display: grid;
-  grid-template-columns: auto 1fr auto auto;
+  grid-template-columns: auto 1fr auto;
   align-items: center;
   gap: clamp(24px, 4vw, 54px);
   padding-bottom: 46px;
@@ -29,16 +29,10 @@
   width: clamp(128px, 15vw, 168px);
 }
 
-.footer__tagline {
-  max-width: 260px;
-  font-size: 0.85rem;
-  line-height: 1.65;
-  color: #8b8b8b;
-}
-
 .footer__nav {
   display: flex;
   flex-wrap: wrap;
+  justify-content: flex-end;
   gap: 22px;
   font-size: 0.8rem;
   color: #a1a1a1;
@@ -82,7 +76,7 @@
   align-items: center;
   gap: 0.08em;
   padding-bottom: 26px;
-  font-family: var(--font-display);
+  font-family: var(--font-logo);
   font-size: clamp(4rem, 14.5vw, 12.5rem);
   font-weight: 900;
   line-height: 0.78;

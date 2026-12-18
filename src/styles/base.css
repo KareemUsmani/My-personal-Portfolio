@@ -12,8 +12,9 @@
   --line: #e7e2dc;
   --green: #22c55e;
 
-  --font-display: 'Archivo', 'Arial Black', 'Helvetica Neue', sans-serif;
-  --font-body: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-display: 'Bricolage Grotesque', 'Arial Black', 'Helvetica Neue', sans-serif;
+  --font-logo: 'Archivo', 'Arial Black', 'Helvetica Neue', sans-serif;
+  --font-body: 'Manrope', 'Segoe UI', system-ui, -apple-system, sans-serif;
   --font-script: 'Great Vibes', 'Segoe Script', cursive;
 
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
@@ -138,6 +139,15 @@ svg {
 .container {
   width: min(100% - 96px, var(--shell));
   margin-inline: auto;
+}
+
+.particle-backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
 }
 
 .section {

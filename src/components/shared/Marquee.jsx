@@ -6,7 +6,8 @@ export default function Marquee({
   reverse = false,
   variant = 'red',
 }) {
-  const row = [...items, ...items]
+  const repeats = Math.max(2, Math.ceil(16 / Math.max(items.length, 1)))
+  const row = Array.from({ length: repeats }, () => items).flat()
 
   return (
     <div className={`marquee marquee--${variant}${reverse ? ' marquee--reverse' : ''}`} aria-hidden="true">

@@ -6,15 +6,7 @@ import Hero from '../sections/Hero/Hero'
 import Projects from '../sections/Projects/Projects'
 import Skills from '../sections/Skills/Skills'
 
-const marqueeItems = [
-  'Full Stack Development',
-  'React',
-  'Three.js',
-  'Node.js',
-  'UI / UX',
-  'WebGL',
-  'Open to Work',
-]
+const marqueeItems = ['React', 'Node.js', 'Express.js', 'MongoDB']
 
 export default function Home({ ready }) {
   return (

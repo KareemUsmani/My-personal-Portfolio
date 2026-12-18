@@ -12,12 +12,6 @@ export default function Footer() {
             <img className="logo__image" src="/images/brand-logo-white.png" alt="" />
           </a>
 
-          <p className="footer__tagline">
-            Building fast, thoughtful
-            <br />
-            products for the web.
-          </p>
-
           <nav className="footer__nav" aria-label="Footer navigation">
             {navLinks.map((link) => (
               <a key={link.href} href={link.href}>

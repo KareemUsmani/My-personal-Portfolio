@@ -5,6 +5,11 @@
   background: var(--paper-2);
 }
 
+.projects .container {
+  position: relative;
+  z-index: 1;
+}
+
 .projects .eyebrow__dot {
   display: none;
 }
@@ -40,7 +45,8 @@
 
 .projects__filters {
   display: flex;
-  flex-wrap: wrap;
+  flex: none;
+  flex-wrap: nowrap;
   gap: 4px;
   padding: 5px;
   border: 1px solid #e5e0d9;
@@ -353,6 +359,23 @@
   border-radius: 100px;
   background: #0b0b0b;
   opacity: 0.14;
+}
+
+.mock--shot {
+  background: #f5f2ee;
+}
+
+.mock__shot {
+  display: block;
+  width: 100%;
+  height: calc(100% - 3.1em);
+  object-fit: cover;
+  object-position: top center;
+  transition: transform 0.8s var(--ease);
+}
+
+.project:hover .mock__shot {
+  transform: scale(1.035);
 }
 
 /* ---- dashboard ---- */
